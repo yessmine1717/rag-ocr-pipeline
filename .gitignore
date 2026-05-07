@@ -6,6 +6,9 @@ venv/
 env/
 ENV/
 
+# Kiro AI assistant files
+.kiro/
+
 # ChromaDB persistence
 data/chroma_db/
 
